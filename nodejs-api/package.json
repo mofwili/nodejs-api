@@ -1,0 +1,13 @@
+{
+  "name": "nodejs-api",
+  "version": "1.0.0",
+  "description": "Simple Node.js API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"No tests implemented yet\" && exit 0",
+    "integration-test": "echo \"No integration tests yet\" && exit 0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
